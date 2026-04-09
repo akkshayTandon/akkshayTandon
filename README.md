@@ -1,7 +1,7 @@
 # 💫 About Me:
-👋 Hi, I’m Akkshay Tandon, a computer applications graduate from BBD University, Lucknow currently pursuing Master's.<br>🔭 I’m currently looking for internships and full time roles.<br>🔗Visit [MyLinkTree](https://akkshaytandon.github.io/MyLinkTree/) portfolio.<br>🤝 I’m looking for help with my project [Hartan](https://github.com/akkshayTandon/react-hartan) and [Farzi Vichar API](https://github.com/akkshayTandon/farzi-vichar-api) .<br>🌱 I’m currently learning on [HackerRank](https://www.hackerrank.com/profile/akkshay65) and [Leetcode](https://leetcode.com/u/akkshaytandon/), pursuing JavaScript Algorithms and Data Structures certification from [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/).<br>⚡ Fun fact - I can solve a Rubik's Cube. I also write Hindi poetry/shayari. You can see them [here](https://www.instagram.com/farzivichar/).
+👋 Hi, I’m Akkshay Tandon, a computer applications graduate from BBD University, Lucknow currently pursuing Master's.<br>🔭 I’m currently looking for internships and full time roles.<br>🔗Visit [MyLinkTree](https://akkshaytandon.github.io/MyLinkTree/) portfolio.<br>🤝 I’m looking for help with my project [Hartan](https://github.com/akkshayTandon/react-hartan) and [Farzi Vichar API](https://github.com/akkshayTandon/farzi-vichar-api) .<br>🌱 I’m currently learning on [HackerRank](https://www.hackerrank.com/profile/akkshay65), [Leetcode](https://leetcode.com/u/akkshaytandon/), [neetcode](https://neetcode.io/), [freeCodeCamp](https://www.freecodecamp.org/learn/full-stack-developer-v9/).<br>⚡ Fun fact - I can solve a Rubik's Cube. I also write Hindi poetry/shayari. You can see them [here](https://www.instagram.com/farzivichar/).
 
-> [![](https://visitcount.itsvg.in/api?id=akkshayTandon&icon=5&color=12)](https://visitcount.itsvg.in)
+> ![](https://komarev.com/ghpvc/?username=akkshayTandon)
 
 ## 🌐 Socials:
 > [![LinkedIn](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg)](https://linkedin.com/in/akkshaytandon)
@@ -62,7 +62,10 @@
 
 # 📊 GitHub Stats:
 > ![](https://github-readme-stats.vercel.app/api/top-langs/?username=akkshayTandon&theme=radical&hide_border=true&include_all_commits=true&count_private=false&layout=compact)<br/> ![](https://github-readme-streak-stats.herokuapp.com/?user=akkshayTandon&theme=radical&hide_border=true)  ![](https://github-readme-stats.vercel.app/api?username=akkshayTandon&theme=radical&hide_border=true&include_all_commits=true&count_private=false)<br/>
+
+<!--
  [![akkshayTandon's GitHub | Stats](https://stats.quine.sh/akkshayTandon/github?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=akkshayTandon)
+-->
 
 ## 🏆 GitHub Trophies
 > ![](https://github-profile-trophy.vercel.app/?username=akkshayTandon&theme=onedark&no-frame=true&no-bg=false&margin-w=4)
@@ -72,6 +75,7 @@
 
 ### 🔝 Top Contributed Repo
 > ![](https://github-contributor-stats.vercel.app/api?username=akkshayTandon&limit=5&theme=onedark&combine_all_yearly_contributions=true)
+> [![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=akkshayTandon)](https://github.com/LordDashMe/github-contribution-stats/)
 
 ### 😂 Random Dev Meme
 <!-- > <img src='https://randommeme-five.vercel.app/' style="height: 400px;"/> -->
