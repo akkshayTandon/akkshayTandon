@@ -10,7 +10,8 @@
 [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/tandonakkshay/)
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/AkkshayTandon)
 <a href="https://www.hackerrank.com/profile/akkshay65"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="52" height="40" alt="hackerrank logo"  /></a>
-<a href="https://leetcode.com/u/akkshaytandon/"><img src="https://img.icons8.com/?size=100&id=wDGo581Ea5Nf&format=png&color=000000" width="52" height="40" alt="leetcode logo"  /></a>
+<a href="https://leetcode.com/u/akkshaytandon/"><img src="https://img.icons8.com/?size=100&id=wDGo581Ea5Nf&format=png&color=000000" width="45" height="40" alt="leetcode logo"  /></a>
+<a href="https://www.codechef.com/users/akkshaytandon"><img src="https://cdn.codechef.com/sites/all/themes/abessive/cc-logo.png" width="60" height="40" alt="leetcode logo"  /></a>
 
 # 💻 Tech Stack:
 
